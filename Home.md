@@ -1,3 +1,5 @@
+<img src = 'favicon.ico' height="60" alt="Pluralsight Logo" />
+
 # Welcome to the pluralsight-github wiki!
 
 Paragraph text here
