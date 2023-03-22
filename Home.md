@@ -1,4 +1,5 @@
-<img src = 'favicon.ico' height="60" alt="Pluralsight Logo" />
+<img src = 'https://gillcleerenpluralsight.blob.core.windows.net/files/pluralsight.png' height = '60' />
+
 
 # Welcome to the pluralsight-github wiki!
 
